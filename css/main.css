@@ -237,6 +237,12 @@ body {
   justify-content: space-between;
   flex-wrap: wrap;
 }
+.pancake_menu_list {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  
+  }
 
 .menu_list_recommended {
   /* トップページのメニューリストには別途paddingの設定（マルチクラス） */
@@ -249,6 +255,7 @@ body {
   flex-direction: row-reverse;
   box-shadow: 2px 2px 5px rgba(0,0,0,0.4);
   margin-bottom: 20px;
+  
 }
 .menu_item_content {
   width: 45%;
